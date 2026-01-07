@@ -1,0 +1,1991 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* font-family: "Roboto Slab", serif; */
+    font-family: 'impact';
+}
+
+body{
+    background: url('media/background.png');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center top;
+}
+
+
+.background{
+    width: 100%;
+    min-height: 800px;
+    background-color: rgba(0, 0, 0, 0.95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub-background{
+    width: 96%;
+    min-height: 800px;
+}
+
+.nav-bar{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width: 15%;
+    height: 90px;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+}
+
+.logo h2{
+    margin-left: 15px;
+    background: #800020;
+    background-clip: text;
+    color: transparent;  /* Make the text itself transparent so the gradient shows through */
+}
+
+.nav-options{
+    width: 65%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-options ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+    height: 90px;
+    width: 52%;
+    font-size: 14px;
+}
+
+.nav-options ul li a{
+    position: relative;
+    text-decoration: none;
+    color: white;
+    padding-bottom: 6px;
+}
+
+.nav-options ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: #800020;
+    transition: width 0.4s ease;
+}
+
+.nav-options ul li a:hover::after {
+    width: 100%;
+}
+
+.nav-options ul li a i{
+    font-size: 15px;
+    margin-right: 2px;
+}
+
+
+.contact-con{
+    width: 20%;
+    height: 90px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* From Uiverse.io by Gaurav-WebDev */ 
+.contact-con .button{
+    height: 40px;
+    width: 150px;
+    position: relative;
+    background-color: transparent;
+    cursor: pointer;
+    /* border: 1px solid rgba(255, 255, 255, 0.459); */
+    border: 1px solid #800020;
+    overflow: hidden;
+    border-radius: 30px;
+    color: #333;
+    transition: all 0.5s ease-in-out;
+
+}
+
+.btn-txt {
+    z-index: 1;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.type1::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    transition: all 0.5s ease-in-out;
+    border-radius: 30px;
+    visibility: hidden;
+    height: 10px;
+    width: 10px;
+    z-index: -1;
+    background-color: grey;
+}
+
+.button:hover {
+    box-shadow: 1px 1px 200px #252525;
+    color: #121212;
+    border: none;
+    background: #800020;
+}
+
+.type1:hover::after {
+    visibility: visible;
+    transform: scale(100) translateX(2px);
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    width: 30px;
+    gap: 6px;
+    margin-right: 50px;
+}
+
+.hamburger span {
+    width: 100%;
+    height: 4px;
+    background-color: white;
+    transition: all 0.4s ease;
+}
+
+.container{
+    width: 100%;
+    height: 550px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub-container{
+    width: 100%;
+    height: 550px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro-con{
+    width: 55%;
+    height: 500px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.intro-con h1{
+    font-size: 65px;
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    line-height: 90px;
+    width: 100%;
+    background-color: transparent;
+    color: white;
+}
+
+.intro-con ol{
+    list-style: none;
+
+    --height: 5rem;
+    height: var(--height);
+    line-height: var(--height);
+    overflow: hidden;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: flex-start;
+}
+
+.intro-con ol li{
+    display: inline-block;
+    animation: slide calc(3*3.8*2s) steps(3) infinite;
+}
+
+.intro-con ol li span{
+    background: #800020;
+    background-clip: text;
+    color: transparent; 
+    white-space: nowrap;
+    display: inline-block;
+    width: 0%;
+    border-right: 3px solid rgba(255, 255, 255, 0.646);
+    animation: cursor .8s step-end infinite,
+        typing 3.8s steps(18) infinite alternate;
+}
+
+@keyframes cursor {
+    50%{
+        border-color: transparent;
+    }
+}
+
+@keyframes typing {
+    0%,10%{
+        width: 0%;
+    }
+    75%,100%{
+        width: 100%;
+    }
+}
+
+@keyframes slide {
+    100% {
+        transform: translateY(-300%);
+    }
+}
+
+
+
+
+.picture-con{
+    width: 40%;
+    height: 500px;
+    background-color: transparent;
+    border-radius: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.picture{
+    position: relative;
+    width: 350px;
+    height: 350px;
+    /* background-color: rgb(107, 106, 106); */
+    background: #800020;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.picture::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    z-index: -1;
+    background: #800020;
+    filter: blur(12px);
+    border-radius: 50%;
+}
+
+.picture:hover::after{
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    z-index: -1;
+    background: #800020;
+    filter: blur(13px);
+    border-radius: 50%;
+}
+
+.picture img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* About section */
+
+.about{
+    width: 96%;
+    min-height: 800px;
+    background-color: transparent;
+    margin-top: 60px;
+}
+
+.heading{
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+}
+
+.heading h1{
+    background: #800020; 
+    background-clip: text;
+    color: transparent;  /* Make the text itself transparent so the gradient shows through */
+    font-size: 60px;
+    letter-spacing: 2px;
+}
+
+.about-con{
+    width: 100%;
+    height: 550px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subAboutcon{
+    width: 80%;
+    height: 500px;
+    background-color: transparent;
+    display: flex;
+}
+
+.writeUp{
+    width: 55%;
+    height: 425px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: justify;
+    font-size: 16.5px;
+    color: white;
+    line-height: 22px;
+}
+
+.writeUpbuttonCon{
+    width: 100%;
+    height: 60px;
+    background-color: transparent;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.writeUpbuttonCon a{
+    text-decoration: none;
+}
+
+/* From Uiverse.io by adamgiebl */ 
+.writeUpbuttonCon button {
+    font-family: inherit;
+    font-size: 16px;
+    color: black;
+    width: 125px;
+    height: 45px;
+    background: #800020;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.writeUpbuttonCon button span {
+    display: block;
+    margin-left: 0.5em;
+    transition: all 0.3s ease-in-out;
+}
+
+.writeUpbuttonCon button svg {
+    display: block;
+    transform-origin: center center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.writeUpbuttonCon button:hover .svg-wrapper {
+    animation: fly-1 0.6s ease-in-out infinite alternate;
+}
+
+.writeUpbuttonCon button:hover svg {
+    transform: translateX(2.1em) rotate(45deg) scale(1.1);
+}
+
+.writeUpbuttonCon button:hover span {
+    transform: translateX(6em);
+}
+
+.writeUpbuttonCon button:active {
+    transform: scale(0.95);
+}
+
+@keyframes fly-1 {
+    from {
+        transform: translateY(0.1em);
+    }
+
+    to {
+        transform: translateY(-0.1em);
+    }
+}
+
+
+.imagecon{
+    width: 45%;
+    height: 500px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.backdrop{
+    position: relative;
+    width: 50%;
+    height: 340px;
+    background: #800020;
+    border-radius: 12px;
+    z-index: 1;
+}
+
+.backdrop::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    z-index: -1;
+    background: #800020;
+    filter: blur(12px);
+    border-radius: 10px;
+}
+
+.backdrop:hover::after{
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    z-index: -1;
+    background: #800020;
+    filter: blur(13px);
+    border-radius: 10px;
+}
+
+.sub-imagecon{
+    width: 100%;
+    height: 340px;
+    background-color: black;
+    border-radius: 12px;
+}
+
+.sub-imagecon img{
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Services */
+
+.service{
+    width: 96%;
+    min-height: 600px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+
+.subServicecon{
+    width: 95%;
+    height: 500px;
+    background-color: transparent;
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.subServicecon .backBox{
+    width: 24%;
+    height: 345px;
+    background: #800020;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all .4s ease-in-out;
+}
+
+.subServicecon .box{
+    width: 100%;
+    height: 345px;
+    background-color: black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all .3s ease-in-out;
+    color: #646464;
+    border: 1px solid rgba(255, 255, 255, 0.247);
+}
+
+.subServicecon .box:hover{
+    transform: scale(0.98);
+    border-radius: 10px;
+    color: #fff;
+}
+
+.subBox{
+    width: 85%;
+    height: 300px;
+    background-color: transparent;
+}
+
+.subBox .icon{
+    width: 80px;
+    height: 70px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+}
+
+.subBox .icon i{
+    width: 50px;
+    height: 50px;
+    background: #800020;
+    border-radius: 50%;
+    font-size: 30px;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subBox .heading{
+    width: 100%;
+    height: 70px;
+    background-color: transparent;
+    margin-top: 20px;
+    font-size: 21px;
+}
+
+.subBox .body{
+    width: 100%;
+    height: 150px;
+    background-color: transparent;
+    font-size: 14px;
+    line-height: 23px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subBox .icon1{
+    width: 80px;
+    height: 70px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+}
+
+.subBox .heading1{
+    width: 100%;
+    height: 70px;
+    background-color: transparent;
+    margin-top: 20px;
+    font-size: 21px;
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    display: flex;
+    align-items: center;
+}
+
+.subBox .icon1 i{
+    font-size: 40px;
+    background: #800020;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Projects */
+
+.project{
+    width: 96%;
+    min-height: 800px;
+    background-color: transparent;
+    margin-top: 15%;
+}
+
+.project-con{
+    width: 100%;
+    min-height: 700px;
+    margin-top: 100px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub-project{
+    width: 95%;
+    height: 650px;
+    background-color: transparent;
+    display: flex;
+    gap: 20px;
+}
+
+.backdropProject{
+    width: 30%;
+    height: 440px;
+    position: relative;
+    background: #800020;
+    border-radius: 12px;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.backdropProject::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    z-index: -1;
+    background: #800020;
+    filter: blur(10px);
+    border-radius: 10px;
+}
+
+.backdropProject a{
+    text-decoration: none;
+}
+
+.project-box{
+    width: 100%;
+    height: 440px;
+    background-color: black;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub-projectBox{
+    width: 92%;
+    height: 420px;
+    background-color: transparent;
+    border-radius: 12px;
+}
+
+.project-image{
+    width: 100%;
+    height: 220px;
+    background-color: gray;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.project-image img{
+    width: 100%;
+    height: 100%;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    object-fit: cover;
+}
+
+.project-desc{
+    width: 100%;
+    height: 200px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.project-desc h4{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    font-size: 25px;
+    color: white;
+}
+
+.project-desc p{
+    width: 100%;
+    height: 50px;
+    background-color: transparent;
+    color: white;
+    font-size: 14px;
+}
+
+.project-desc .last-details{
+    width: 100%;
+    height: 30px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.project-desc .css{
+    width: 50px;
+    height: 30px;
+    border-radius: 20px;
+    border: 1px solid #800020;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+}
+
+.project-desc .react{
+    width: 70px;
+    height: 30px;
+    border-radius: 20px;
+    border: 1px solid #800020;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+}
+
+/* From Uiverse.io by adamgiebl */ 
+.project-desc button{
+  position: relative;
+  display: inline-block;
+  padding: 5px 20px;
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: white;
+  background: transparent;
+  cursor: pointer;
+  transition: ease-out 0.5s;
+  border: 2px solid #800020;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 0 #800020;
+  margin-top: 10px;
+}
+
+button:hover {
+  color: black;
+  box-shadow: inset 0 -100px 0 0 #800020;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+/* skill section */
+
+
+
+
+
+.skill-con{
+    width: 100%;
+    height: 800px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.backdropSkill{
+    width: 65%;
+    height: 300px;
+    background: #800020;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.skill{
+    background-color: black;
+    border-radius: 5px;
+    width: 99%;
+    height: 290px;
+    border-radius: 12px;
+}
+
+.skill li{
+    margin: 20px 0;
+    padding: 10px;
+    list-style: none;
+    color: white;
+}
+
+.skill li .bar{
+    background-color: #121212;
+    display: block;
+    height: 20px;
+    border: 1px solid rgba(0,0,0,0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+    transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+}
+
+.skill li .bar:hover{
+    box-shadow: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22);
+}
+
+.skill li .bar span{
+    height: 20px;
+    float: left;
+    width: 0;
+    background: #800020;
+    transition: width 1.8s cubic-bezier(.25,.8,.25,1);
+}
+
+.html{
+    width: 94%;
+}
+
+.css2{
+    width: 80%;
+}
+
+.javascript{
+    width: 30%;
+}
+
+
+/* animation trigger */
+.skill li .bar span.animate {
+    width: var(--skill-width);
+}
+
+
+
+/* contact section */
+
+.contact{
+    width: 96%;
+    min-height: 800px;
+    background-color: transparent;
+}
+
+.sub-contact{
+    width: 100%;
+    height: 650px;
+    background-color: transparent;
+    display: flex;
+}
+
+.contact1{
+    width: 40%;
+    height: 650px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub-contact1{
+    width: 90%;
+    height: 490px;
+    background-color: transparent;
+}
+
+.sub-contact1 h2{
+    width: 100%;
+    height: 180px;
+    background-color: transparent;
+    display: flex;
+    font-family: "Roboto Slab", serif;
+    font-size: 80px;
+    color: white;
+    line-height: 80px;
+}
+
+.sub-contact1 p{
+    width: 100%;
+    height: 130px;
+    background-color: transparent;
+    color: white;
+    font-size: 20px;
+    line-height: 28px;
+    margin-top: 10px;
+}
+
+.sub-contact1 .info-box{
+    width: 100%;
+    height: 105px;
+    margin-top: 10px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.info-box .email-phone{
+    width: 100%;
+    height: 50px;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-box  i{
+    font-size: 25px;
+    color: white;
+}
+
+.info-box span{
+    width: 86%;
+    font-size: 18px;
+    color: white;
+}
+
+/* form container */
+
+.contact2{
+    width: 60%;
+    height: 650px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub-form{
+    width: 92%;
+    height: 550px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 10px #800020;
+    border-radius: 15px;
+}
+
+form{
+    width: 92%;
+    height: 500px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form1{
+    width: 100%;
+    height: 100px;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-con{
+    width: 48%;
+    height: 80px;
+    background-color: rgba(128, 128, 128, 0.247);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-con input{
+    width: 75%;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 18px;
+}
+
+.input-con i{
+    font-size: 20px;
+    color: white;
+    margin-left: 3%;
+}
+
+.form2{
+    width: 100%;
+    height: 100px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-con2{
+    width: 100%;
+    height: 80px;
+    background-color: rgba(128, 128, 128, 0.247);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-con2 input{
+    width: 92%;
+    height: 60px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 18px;
+}
+
+.input-con2 i{
+    font-size: 20px;
+    color: white;
+    margin-left: 2%;
+}
+
+.form3{
+    width: 100%;
+    height: 220px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-con3{
+    width: 100%;
+    height: 200px;
+    background-color: rgba(128, 128, 128, 0.247);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-con3 textarea{
+    width: 92%;
+    height: 150px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 18px;
+    resize: none;
+}
+
+.form4{
+    width: 100%;
+    height: 90px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+}
+
+.form4 .button{
+    height: 60px;
+    width: 40%;
+    position: relative;
+    background-color: transparent;
+    cursor: pointer;
+    /* border: 1px solid rgba(255, 255, 255, 0.459); */
+    border: 1px solid #800020;
+    overflow: hidden;
+    border-radius: 10px;
+    color: #333;
+    transition: all 0.5s ease-in-out;
+
+}
+
+.form4 .button .btn-txt {
+    z-index: 1;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 16px;
+}
+
+.type2:hover {
+    box-shadow: 1px 1px 200px #252525;
+    color: black;
+    border: none;
+    background: #800020;
+}
+
+.type2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    transition: all 0.5s ease-in-out;
+    border-radius: 30px;
+    visibility: hidden;
+    height: 10px;
+    width: 10px;
+    z-index: -1;
+    background-color: grey;
+}
+
+.type2:hover::after {
+    visibility: visible;
+    transform: scale(100) translateX(2px);
+}
+
+/* Footer */
+
+footer{
+    width: 100%;
+    height: 280px;
+    /* background-color: rgba(20, 20, 20, 0.897); */
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sub-footer{
+    width: 96%;
+    height: 200px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sub-footer .icons{
+    width: 40%;
+    height: 60px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    width: 40%;
+    list-style: none;
+    font-size: 28px;
+}
+
+.icons ul li a{
+    text-decoration: none;
+}
+
+.icons ul li a i{
+    color: #bdbcbc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 11px;
+    border-radius: 50%;
+}
+
+.icons ul li a i:hover{
+    background: #800020;
+    background-clip: text;
+    color: transparent; 
+}
+
+.sub-footer .links{
+    width: 60%;
+    height: 60px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.links ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    width: 70%;
+    list-style: none;
+    font-size: 16px;
+}
+
+.links ul li a{
+    text-decoration: none;
+    color: #bdbcbc;
+}
+
+.links ul li a:hover{
+    background: #800020;
+    background-clip: text;
+    color: transparent; 
+}
+
+.sub-footer .trademark{
+    width: 40%;
+    height: 60px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #bdbcbc;
+    font-size: 16px;
+}
+
+
+/* Floating button */
+.floatingButton{
+    width: 110px;
+    height: 90px;
+    background-color: transparent;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.floatingButton .button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(20, 20, 20);
+    border: none;
+    font-weight: 600;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 0px 3px #800020;
+    cursor: pointer;
+    transition-duration: 0.3s;
+    transition: opacity 0.3s ease;
+    overflow: hidden;
+    position: relative;
+}
+
+.floatingButton .svgIcon {
+    width: 12px;
+    transition-duration: 0.3s;
+}
+
+.floatingButton .svgIcon path {
+    fill: white;
+}
+
+.floatingButton .button:hover {
+    width: 90px;
+    border-radius: 50px;
+    transition-duration: 0.3s;
+    background-color: #800020;
+    align-items: center;
+}
+
+.floatingButton .button:hover .svgIcon {
+    /* width: 20px; */
+    transition-duration: 0.3s;
+    transform: translateY(-200%);
+}
+
+.floatingButton .button::before {
+    position: absolute;
+    left: 13px;
+    top: 14px;
+    content: "Back to Top";
+    color: black;
+    font-size: 0px;
+}
+
+.floatingButton .button:hover::before {
+    font-size: 11px;
+    opacity: 1;
+    bottom: unset;
+    /* transform: translateY(-30px); */
+    transition-duration: 0.3s;
+}
+
+
+/* Tablet screen */
+@media (min-width: 751px) and (max-width: 1200px) {
+    body{
+        background-position: center;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .logo{
+        width: 25%;
+    }
+
+    .nav-options {
+        display: none;
+        position: absolute;
+        top: 80px;
+        right: 65px;
+        width: 200px;
+        height: fit-content;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        padding: 15px;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        z-index: 1000;
+    }
+
+    .nav-options .list {
+        flex-direction: column;
+        gap: 20px;
+        width: 200px;
+        height: 290px;
+        background-color: transparent;
+    }
+
+    .nav-options.show {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-con{
+        width: 100%;
+    }
+
+    .sub-container{
+        width: 92%;
+    }
+
+    .intro-con{
+        width: 55%;
+        background-color: transparent;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .intro-con h1{
+        width: 95%;
+        font-size: 35px;
+        line-height: 50px;
+        background-color: transparent;
+    }
+
+    .intro-con ol{
+        background-color: transparent;
+        height: 4rem;
+        line-height: 4rem;
+    }
+
+    .picture-con{
+        width: 40%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .picture{
+        width: 290px;
+        height: 290px;
+
+    }
+
+    .about-con{
+        background-color: transparent;
+    }
+
+    .subAboutcon{
+        width: 80%;
+        background-color: transparent;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .writeUp{
+        background-color: transparent;
+        line-height: 18px;
+        height: 350px;
+        font-size: 15px;
+        justify-content: flex-start;
+    }
+
+    .imagecon{
+        background-color: transparent;
+        align-items: flex-start;
+        height: 350px;
+    }
+
+    .backdrop{
+        width: 60%;
+        height: 250px;
+    }
+
+    .sub-imagecon{
+        height: 250px;
+    }
+
+    .subServicecon{
+        display: flex;
+        flex-wrap: wrap;
+        min-height: 800px;
+        background-color: transparent;
+    }
+
+    .subServicecon .backBox{
+        background-color: transparent;
+        width: 48%;
+        height: 345px;
+    }
+
+    .box .heading{
+        background-color: transparent;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .project{
+        margin-top: 100px;
+        background-color: transparent;
+    }
+
+    .sub-project{
+        margin-top: -70px;
+        background-color: transparent;
+    }
+
+    .backdropProject{
+        width: 45%;
+        height: 460px;
+        
+    }
+
+    .project-box{
+        height: 460px;
+    }
+
+    .sub-projectBox{
+        height: 430px;
+        background-color: transparent;
+    }
+
+    .project-desc{
+        height: 220px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        background-color: transparent;
+    }
+
+    .project-desc .css{
+        width: 50px;
+        height: 20px;
+    }
+
+    .project-desc .react{
+        width: 80px;
+        height: 20px;
+    }
+
+    .backdropSkill{
+        width: 90%;
+    }
+
+    .sub-contact{
+        flex-direction: column;
+        height: fit-content;
+    }
+
+    .contact1{
+        width: 100%;
+        height: fit-content;
+        background-color: transparent;
+    }
+
+    .contact1 .sub-contact1{
+        width: 90%;
+        background-color: transparent;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 430px;
+    }
+
+    .contact1 .sub-contact1 h2{
+        font-size: 40px;
+        line-height: 60px;
+        background-color: transparent;
+        width: 40%;
+        height: fit-content;
+        text-align: center;
+    }
+
+    .contact1 .sub-contact1 p{
+        width: 70%;
+        height: fit-content;
+        text-align: center;
+        background-color: transparent;
+        margin-top: 20px;
+    }
+
+    .contact1 .sub-contact1 .info-box{
+        width: 80%;
+        height: fit-content;
+        flex-direction: row;
+        background-color: transparent;
+        margin-top: 40px;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .contact1 .sub-contact1 .info-box .email-phone{
+        flex-direction: column;
+        height: fit-content;
+        background-color: transparent;
+        width: 40%;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .contact2{
+        width: 100%;
+        height: fit-content;
+    }
+
+    footer{
+        margin-top: 40px;
+    }
+
+    .links ul{
+        width: 90%;
+    }
+
+}
+
+/* Mobile screen */
+
+@media (min-width: 0) and (max-width: 750px) {
+    .background{
+        background-position: 900px;
+    }
+
+    .hamburger {
+        display: flex;
+        background-color: transparent;
+        position: absolute;
+        right: -20px;
+    }
+
+    .logo{
+        width: 40%;
+        font-size: 18px;
+    }
+
+    .nav-options {
+        display: none;
+        position: absolute;
+        top: 80px;
+        right: 30px;
+        width: 170px;
+        height: fit-content;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        padding: 15px;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        z-index: 1000;
+    }
+
+    .nav-options .list {
+        flex-direction: column;
+        gap: 20px;
+        width: 200px;
+        height: 290px;
+        background-color: transparent;
+    }
+
+    .nav-options.show {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-con{
+        width: 100%;
+    }
+
+    .container{
+        background-color: transparent;
+        height: 800px;
+    }
+
+    .sub-container{
+        width: 100%;
+        height: 700px;
+        background-color: transparent;
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .intro-con{
+        width: 100%;
+        height: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: transparent;
+        text-align: center;
+    }
+
+    .intro-con h1{
+        font-size: 33px;
+        line-height: 50px;
+        width: 97%;
+    }
+
+    .intro-con ol{
+        background-color: transparent;
+        height: 3.5rem;
+        line-height: 3.5rem;
+        align-items: center;
+    }
+
+    .picture-con{
+        width: 100%;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .picture{
+        width: 330px;
+        height: 330px;
+
+    }
+
+    .heading{
+        background-color: transparent;
+        font-size: 25px;
+    }
+
+    .heading h1{
+        font-size: 40px;
+    }
+
+    .about-con{
+        width: 100%;
+        height: 850px;
+        background-color: transparent;
+    }
+
+    .subAboutcon{
+        width: 95%;
+        height: 830px;
+        background-color: transparent;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .imagecon{
+        width: 100%;
+        height: 350px;
+        background-color: transparent;
+    }
+
+    .writeUp{
+        width: 97%;
+        height: 550px;
+        background-color: transparent;
+        font-size: 17px;
+        display: flex;
+        justify-content: flex-start;
+        line-height: 23px;
+    }
+
+    .writeUpbuttonCon{
+        margin-top: 8px;
+        background-color: transparent;
+        height: 50px;
+    }
+
+    .backdrop{
+        width: 50%;
+        height: 250px;
+    }
+
+    .sub-imagecon{
+        height: 250px;
+    }
+
+    .service{
+        height: fit-content;
+        background-color: transparent;
+        margin-top: 100px;
+    }
+
+    .subServicecon{
+        background-color: transparent;
+        height: fit-content;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .subServicecon .backBox{
+        width: 96%;
+        height: 346px;
+    }
+
+    .box .heading{
+        background-color: transparent;
+        display: flex;
+        justify-content: flex-start;
+        font-size: 25px;
+    }
+
+    .subBox .body{
+        font-size: 16px;
+    }
+
+    .project{
+        margin-top: 100px;
+        min-height: 800px;
+        background-color: transparent;
+    }
+
+    .project-con{
+        margin-top: -30px;
+        background-color: transparent;
+    }
+
+    .sub-project{
+        flex-direction: column;
+        height: fit-content;
+        background-color: transparent;
+        margin-bottom: 120px;
+    }
+
+    .backdropProject{
+        width: 100%;
+        height: 450px;
+    }
+
+    .project-box{
+        height: 450px;
+        background-color: black;
+    }
+
+    .sub-projectBox{
+        height: 425px;
+        background-color: transparent;
+    }
+
+    .project-desc{
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        background-color: transparent;
+    }
+
+    .project-desc h4{
+        font-size: 20px;
+    }
+
+    .project-desc p{
+        background-color: transparent;
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+
+    .project-desc .css{
+        width: 50px;
+        height: 25px;
+    }
+
+    .project-desc .react{
+        width: 80px;
+        height: 25px;
+    }
+
+    .backdropSkill{
+        width: 90%;
+    }
+
+    .skill{
+        width: 98%;
+        height: 290px;
+    }
+
+    .sub-contact{
+        flex-direction: column;
+        height: fit-content;
+    }
+
+    .contact1{
+        width: 100%;
+        height: 360px;
+        background-color: transparent;
+    }
+
+    .contact1 .sub-contact1{
+        width: 90%;
+        background-color: transparent;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 360px;
+    }
+
+    .contact1 .sub-contact1 h2{
+        font-size: 34px;
+        line-height: 60px;
+        width: 100%;
+        height: fit-content;
+    }
+
+    .contact1 .sub-contact1 p{
+        width: 100%;
+        height: fit-content;
+        font-size: 19px;
+        margin-top: 20px;
+    }
+
+    .contact1 .sub-contact1 .info-box{
+        width: 100%;
+        height: fit-content;
+        background-color: transparent;
+        margin-top: 35px;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contact1 .sub-contact1 .info-box .email-phone{
+        height: 30px;
+        background-color: transparent;
+        width: 100%;
+    }
+
+    .contact2{
+        width: 100%;
+        height: fit-content;
+        margin-top: 30px;
+    }
+
+    .sub-form{
+        width: 92%;
+        height: 520px;
+    }
+
+    .form1{
+        gap: 15px;
+    }
+
+    .form1, .form2, .form3, .form4{
+        flex-direction: column;
+        height: fit-content;
+        margin-top: 15px;
+    }
+
+    .input-con{
+        width: 100%;
+        height: 60px;
+    }
+
+    .input-con input{
+        width: 80%;
+    }
+
+    .input-con i{
+        margin-right: 3%;
+    }
+
+    .input-con2{
+        width: 100%;
+        height: fit-content;
+    }
+
+    .input-con3{
+        width: 100%;
+        height: 170px;
+    }
+
+    .input-con3 textarea{
+        height: 145px;
+    }
+
+    .form4 .button{
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    footer{
+        height: 400px;
+        margin-top: 40px;
+    }
+
+    .sub-footer{
+        height: 370px;
+        gap: 25px;
+    }
+
+    .icons ul{
+        gap: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .links ul{
+        flex-direction: column;
+        height: fit-content;
+        width: 100%;
+        gap: 15px;
+    }
+
+    footer .sub-footer .trademark{
+        width: 100%;
+        height: 50px;
+    }
+
+}
+
+
+ 
